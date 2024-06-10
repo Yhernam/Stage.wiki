@@ -5,14 +5,14 @@
 **Mission :** Réalisation d'un nouveau site vitrine qui remplacera l'ancien : [NK Formation France](https://nkformationfrance.fr/).
 
 > [!NOTE]
-> Exigences à respecter : même couleurs, même logo, mettre un carrousel sur l'acceuil, plus moderne.
+> Exigences à respecter : même couleurs, même logo, mettre un carrousel sur l'accueil, rendre le site plus moderne.
 
 **1. Récupération des informations et répartition des pages.**
 
 Les différentes pages du site :
 - Accueil (présentation de l'organisme et ses points principaux)
 - Catalogue de formations (présentation des différentes formations proposées par l'organisme)
-- Nous contacter (formulaire de contact)
+- Contact (formulaire de contact avec les informations de contact)
 - Qui sommes-nous ? (présentation plus poussée de l'organisme)
 - Mon espace (formulaire de connexion)
 
