@@ -1,5 +1,5 @@
 # Documentation du stage
-## Semaine 1 & 2 (5 mai 2024 - 14 mai 2024)
+## Semaine 1 (5 juin 2024 - 11 juin 2024)
 
 ### Création du site vitrine
 **Mission :** Réalisation d'un nouveau site vitrine qui remplacera l'ancien : [NK Formation France](https://nkformationfrance.fr/).
@@ -24,3 +24,7 @@ Les différentes pages du site :
 
 **4. Ajout de fonctionnalités supplémentaires.**
 >Nous avons ajouté un mode sombre afin de se mettre à jour sur les récentes tendances en UX/UI.
+
+## Semaine 2 (12 juin 2024 - .. juin 2024)
+
+### Création de la base de données afin de permettre la connexion de l'admin.
