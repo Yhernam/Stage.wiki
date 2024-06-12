@@ -1,6 +1,6 @@
 # Création de la base de données du site
 
-##Etape 1 : Configuration de la base de données
+## Etape 1 : Configuration de la base de données
 
 ```sql
 -- Créez une base de données
@@ -17,13 +17,22 @@ CREATE TABLE admins (
 );
 ```
 
+### Hacher un mot de passe
+
+``` php
+<?php
+$passwordHash = password_hash('ah', PASSWORD_BCRYPT);
+echo $passwordHash;
+?>
+```
+
 ### Insérer un administrateur avec un mot de passe haché
 
 ```sql
-INSERT INTO admins (username, password) VALUES ('admin', '$2y$10$E9kD5HdJ8K1/2u6BszjJ3uYthzy09L/0hfZT9uFq3Kx/lboJSIpa6');
+INSERT INTO admins (username, password) VALUES ('admin', 'hash_du_mot_de_passe');
 ```
 
-##Etape 2 : Formulaire de connexion
+## Etape 2 : Formulaire de connexion
 
 ### Création du fichier html : `connexion.html`
 
@@ -46,7 +55,7 @@ INSERT INTO admins (username, password) VALUES ('admin', '$2y$10$E9kD5HdJ8K1/2u6
 </html>
 ```
 
-##Etape 3 : Script PHP pour traier la connexion
+## Etape 3 : Script PHP pour traier la connexion
 
 ### Créer un fichier `connexion.php`
 
@@ -81,7 +90,7 @@ if ($user && password_verify($form_password, $user['password'])) {
     // Authentification réussie
     $_SESSION['admin_logged_in'] = true;
     $_SESSION['admin_username'] = $user['username'];
-    header("Location: admin_dashboard.php"); // Rediriger vers le tableau de bord admin
+    header("Location: admin/admin.html");
     exit;
 } else {
     // Authentification échouée
@@ -92,7 +101,7 @@ if ($user && password_verify($form_password, $user['password'])) {
 
 ## Etape 4 : Tableau de bord admin (optionnel)
 
-Créer un fichier : `admin_dashboard.php`
+Ajouter en haut du fichier : `admin.html`
 
 ```php
 <?php
