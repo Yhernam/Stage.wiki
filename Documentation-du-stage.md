@@ -1,3 +1,5 @@
+
+***
 # Documentation du stage
 ## Semaine 1 (5 juin 2024 - 11 juin 2024)
 
@@ -10,11 +12,30 @@
 **1. Récupération des informations et répartition des pages.**
 
 Les différentes pages du site :
-- Accueil (présentation de l'organisme et ses points principaux)
-- Catalogue de formations (présentation des différentes formations proposées par l'organisme)
-- Contact (formulaire de contact avec les informations de contact)
-- Qui sommes-nous ? (présentation plus poussée de l'organisme)
-- Mon espace (formulaire de connexion)
++ Navbar (Logo organisme + pages)
+
+**Accueil (présentation de l'organisme et ses points principaux) :**
+> * Carrousel (avec du texte statique dessus)
+> * Présentation du l'organisme
+**- Catalogue de formations (présentation des différentes formations proposées par l'organisme) :**
+> * Déroulant de toutes les formations
+> * Document détails des formations
+> * Possibilité de télécharger les documents
+
+**- Contact (formulaire de contact avec les informations de contact) :**
+> * Formulaire permettant d'enregistrer les informations rentrées pour recontacter le client
+> * Mise à disposition des coordonnées de l'entreprise et horaires de disponibilités
+
+**- A propos (présentation plus poussée de l'organisme) :**
+> * Présentation de l'organisme
+> * Plus d'information sur le contact et le lieu de l'organisme
+> * Présentation des valeurs de l'organisme
+
+**- Connexion (formulaire de connexion) :**
+> * Formulaire pour se connecter à son compte
+> * Connexion pour l'admin
+
++ Footer (contacts (réseaux sociaux + coordonnées), annonce des pages, politique de confidentialité, crédit)
 
 **2. Reproduction du site.**
 >Nous avons reproduit le site fourni afin de se l'approprier et suivre la *Directive Artistique* de celui-ci.
@@ -28,3 +49,5 @@ Les différentes pages du site :
 ## Semaine 2 (12 juin 2024 - .. juin 2024)
 
 ### Création de la base de données afin de permettre la connexion de l'admin.
+
+### Création d'une table afin 
