@@ -46,8 +46,12 @@ Les différentes pages du site :
 **4. Ajout de fonctionnalités supplémentaires.**
 >Nous avons ajouté un mode sombre afin de se mettre à jour sur les récentes tendances en UX/UI.
 
+***
+
 ## Semaine 2 (12 juin 2024 - .. juin 2024)
 
 ### Création de la base de données afin de permettre la connexion de l'admin.
 
 ### Création d'une table afin de récupérer les informations dans le formulaire de contact.
+
+### Création d'un compteur de visiteurs sur le site.
