@@ -50,4 +50,4 @@ Les différentes pages du site :
 
 ### Création de la base de données afin de permettre la connexion de l'admin.
 
-### Création d'une table afin 
+### Création d'une table afin de récupérer les informations dans le formulaire de contact.
