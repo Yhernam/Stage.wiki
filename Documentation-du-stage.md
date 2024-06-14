@@ -55,3 +55,6 @@ Les différentes pages du site :
 ### Création d'une table afin de récupérer les informations dans le formulaire de contact.
 
 ### Création d'un compteur de visiteurs sur le site.
+
+***
+## Rendu d'une première version du site vitrine - 14/06/2024
