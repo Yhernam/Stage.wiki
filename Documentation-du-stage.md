@@ -64,3 +64,5 @@ Les différentes pages du site :
 ### Création d'une card "présentation"
 > * form 
 > * Services proposés par NK-formation
+
+### Création Responsive Card Slider des Formations
