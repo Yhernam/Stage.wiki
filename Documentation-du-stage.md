@@ -58,3 +58,9 @@ Les différentes pages du site :
 
 ***
 ## Rendu d'une première version du site vitrine - 14/06/2024
+***
+## Semaine 3 (17 juin - .. juin 2024)
+
+### Création d'une card "présentation"
+> * form 
+> * Services proposés par NK-formation
