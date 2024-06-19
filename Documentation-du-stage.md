@@ -64,17 +64,25 @@ Les différentes pages du site :
 > [!TIP]
 > Rendre le site plus professionnel. Pour cela, s'inspirer de [Ureachus](https://ureachus.com/).
 
+### Création de la page d'accueil
+> * Navbar (devenant une sidebar lors de la visualisation du site sur téléphone).
+> * Page d'accueil avec petit texte de présentation qui permet de comprendre rapidement ce que propose l'organisme.
+> * Présentation des différents services proposés.
+> * Espace pour contacter.
+> * Footer avec les réseaux qui reste affiché sur le bas de la page lors du scroll (exigence).
+> * Footer regroupant les informations importantes et toutes les pages du site + la politique de confidentialité et les mentions légales.
 
 ### Création d'une card "présentation"
-> * form 
-> * Services proposés par NK-formation
+> * Création d'un form.
+> * Services proposés par NK-formation.
 
-### Création Responsive Card Slider des Formations (fond finit le 18/06)
-> * Confection des images pour les catégories de formation (DALL E)
+### Création de la page Formations
+> * Création de cards slider des formations (fond finit le 18/06).
+> * Confection des images pour les catégories de formation (DALL E).
 
-### Création d'une page de contact
-> * form
-> * A propos de l'entreprise (adresse,n°...)
-> * Valeur + Progress Bar
-> * Réflexion pour la mise en pages
+### Création de la page de contact
+> * Création d'un form qui enregistrera les informations de la personne souhaitant rentrer en contact avec l'organisme.
+> * Petit texte présentant l'entreprise plus en détails (certification, etc).
+> * Mise en avant des valeurs de l'organisme (progress bar).
+> * Réflexion pour la mise en pages.
 
