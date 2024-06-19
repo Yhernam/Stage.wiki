@@ -65,4 +65,12 @@ Les différentes pages du site :
 > * form 
 > * Services proposés par NK-formation
 
-### Création Responsive Card Slider des Formations
+### Création Responsive Card Slider des Formations (fond finit le 18/06)
+> * Confection des images pour les catégories de formation (DALL E)
+
+### Création d'une page de contact
+> * form
+> * A propos de l'entreprise (adresse,n°...)
+> * Valeur + Progress Bar
+> * Réflexion pour la mise en pages
+
