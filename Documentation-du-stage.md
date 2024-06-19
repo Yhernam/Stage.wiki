@@ -48,7 +48,7 @@ Les différentes pages du site :
 
 ***
 
-## Semaine 2 (12 juin 2024 - .. juin 2024)
+## Semaine 2 (12 juin 2024 - 14 juin 2024)
 
 ### Création de la base de données afin de permettre la connexion de l'admin.
 
@@ -60,6 +60,10 @@ Les différentes pages du site :
 ## Rendu d'une première version du site vitrine - 14/06/2024
 ***
 ## Semaine 3 (17 juin - .. juin 2024)
+### Création d'une deuxième version du site vitrine.
+> [!TIP]
+> Rendre le site plus professionnel. Pour cela, s'inspirer de [Ureachus](https://ureachus.com/).
+
 
 ### Création d'une card "présentation"
 > * form 
