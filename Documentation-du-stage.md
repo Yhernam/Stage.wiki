@@ -68,7 +68,9 @@ Les différentes pages du site :
 > * Navbar (devenant une sidebar lors de la visualisation du site sur téléphone).
 > * Page d'accueil avec petit texte de présentation qui permet de comprendre rapidement ce que propose l'organisme.
 > * Présentation des différents services proposés.
-> * Espace pour contacter.
+> * Présentation des partenaires.
+> * Mention de certification.
+> * Espace pour contacter dans un petit card (avec précision des horaires).
 > * Footer avec les réseaux qui reste affiché sur le bas de la page lors du scroll (exigence).
 > * Footer regroupant les informations importantes et toutes les pages du site + la politique de confidentialité et les mentions légales.
 
