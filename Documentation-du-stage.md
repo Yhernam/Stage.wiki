@@ -86,3 +86,7 @@ Les différentes pages du site :
 > * Mise en avant des valeurs de l'organisme (progress bar).
 > * Réflexion pour la mise en pages.
 
+### Création de la connexion.
+> * Possibilité de se connecter à travers la navbar.
+> * Ouverture d'un modal lorsqu'on appuie sur `connexion` qui comporte un form qui permet la connexion.
+
