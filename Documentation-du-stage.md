@@ -91,7 +91,11 @@ Les différentes pages du site :
 > * Formulaire qui permet la connexion (peut être un modal qui s'ouvre).
 
 
-## Création de la page d'accueil
+***
+
+## Création de la version 2 du site vitrine.
+
+### Création de la page d'accueil
 > * Navbar (devenant une sidebar lors de la visualisation du site sur téléphone).
 > * Page d'accueil avec petit texte de présentation qui permet de comprendre rapidement ce que propose l'organisme.
 > * Présentation des différents services proposés.
