@@ -64,7 +64,34 @@ Les différentes pages du site :
 > [!TIP]
 > Rendre le site plus professionnel. Pour cela, s'inspirer de [Ureachus](https://ureachus.com/).
 
-### Création de la page d'accueil
+## Objectifs :
+
+### Accueil : 
+> * Div de présentation (savoir ce que le site propose dès le début).
+> * Étapes afin d'accéder à une formation.
+> * Actualité.
+> * Avis google des clients.
+> * Partenaires.
+> * Certifications.
+> * Footer avec les coordonnées (sticky), les pages, copyright, politique de confidentialité, CGV, Mentions légales.
+
+### Formations : 
+> * Texte court + des points des catégories de chaque formation.
+> * Div qui comporte des cards en carrousel sur chaque catégorie + chacune a un bouton "en savoir plus" avec plus d'informations.
+> * Étapes plus détaillées pour les formations.
+> * Un container qui comporte le "Demander une formation" et ses détails avec un bouton.
+> * Catalogue de formations déjà disponible par catégories en carrousel de cards.
+> * Questions fréquentes.
+
+### Contact : 
+> * Reprendre les informations sur le site.
+> * Le faire correspondre au nouveau style.
+
+### Connexion : 
+> * Formulaire qui permet la connexion (peut être un modal qui s'ouvre).
+
+
+## Création de la page d'accueil
 > * Navbar (devenant une sidebar lors de la visualisation du site sur téléphone).
 > * Page d'accueil avec petit texte de présentation qui permet de comprendre rapidement ce que propose l'organisme.
 > * Présentation des différents services proposés.
